@@ -1,5 +1,4 @@
 
-## Downloads
 You can download the latest stable version of GIDInd for Windows OS below as
 
 - compiled executable file (MATLAB [Runtime](https://de.mathworks.com/products/compiler/matlab-runtime.html) required), as
