@@ -1,7 +1,7 @@
 
 You can download the latest stable version of GIDInd for Windows OS below as
 
-- [compiled executable file](https://github.com/m-kainz/GIDInd/blob/main/GIDInd_2021_02_25.exe) (MATLAB [Runtime](https://de.mathworks.com/products/compiler/matlab-runtime.html) required) or
-- [zip file](https://github.com/m-kainz/GIDInd/blob/main/GIDInd_2021_02_25.zip) (.mlapp-file with associated functions as .m-files, Use [MATLAB App Designer](https://de.mathworks.com/products/matlab/app-designer.html) for individual changes)
+- [compiled executable file](https://github.com/m-kainz/GIDInd/blob/main/GIDInd.exe) (MATLAB [Runtime](https://de.mathworks.com/products/compiler/matlab-runtime.html) required) or
+- [zip file](https://github.com/m-kainz/GIDInd/blob/main/GIDInd_5.4.21.0.zip) (.mlapp-file with associated functions as .m-files, Use [MATLAB App Designer](https://de.mathworks.com/products/matlab/app-designer.html) for individual changes)
 
 ![Logo](https://raw.githubusercontent.com/m-kainz/GIDInd/main/GIDInd_Logo.png)
